@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wenbo Xie · Academic Research Portfolio</title>
+  <meta name="description" content="Academic research portfolio of Wenbo Xie: LLM Agent memory systems, prefix-cache routing, interactive evaluation auditing, statistical risk modeling, and multimodal AI4X." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="brand-home" id="brand-home" href="https://xwb2006.github.io/">Wenbo Xie</a>
+        <span class="brand-sep">/</span>
+        <span class="brand-sub" id="brand-sub">Research</span>
+      </div>
+
+      <div class="topbar-controls">
+        <a class="nav-pill-link" id="back-home-link" href="https://xwb2006.github.io/">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          <span id="back-home-text">Homepage</span>
+        </a>
+
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh">中文</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Overview -->
+    <section class="hero">
+      <div>
+        <h1 class="hero-title" id="hero-title"></h1>
+        <p class="hero-desc" id="hero-desc"></p>
+      </div>
+
+      <div class="stat-strip" id="stat-strip"></div>
+    </section>
+
+    <!-- Category Filters & Search -->
+    <section class="toolbar" aria-label="Research Filters">
+      <div class="filter-bar" id="filter-bar" role="tablist"></div>
+
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="search-input" class="search-input" autocomplete="off" />
+      </div>
+    </section>
+
+    <!-- Research Cards Gallery -->
+    <section class="gallery-grid" id="gallery-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="footer-copy"></span>
+    <div class="footer-links">
+      <a id="footer-home-link" href="https://xwb2006.github.io/">Homepage</a>
+      <a id="footer-github-link" href="https://github.com/xwb2006" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span id="footer-updated"></span>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal Reader -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-sheet" id="modal-sheet">
+      <div class="modal-topbar">
+        <div class="modal-nav-group">
+          <button type="button" class="modal-btn" id="modal-prev"></button>
+          <button type="button" class="modal-btn" id="modal-next"></button>
+        </div>
+        <div class="modal-nav-group">
+          <button type="button" class="modal-btn" id="modal-copy-link"></button>
+          <button type="button" class="modal-btn" id="modal-close"></button>
+        </div>
+      </div>
+      <div class="modal-scroll" id="modal-content"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="research-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
